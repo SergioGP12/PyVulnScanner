@@ -1,0 +1,5 @@
+search 
+images
+dashboard
+admin
+login

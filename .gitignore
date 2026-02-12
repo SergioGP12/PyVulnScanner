@@ -1,0 +1,7 @@
+venv/
+env/
+__pycache__/
+*.pyc
+relatorio_vulns.txt
+*.log
+.vscode/
